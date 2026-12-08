@@ -1,0 +1,510 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Be Vietnam Pro", system-ui, sans-serif;
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --brand-navy: #061844;
+  --brand-electric: #0057ff;
+  --brand-cyan: #06b6d4;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color-scheme: light;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  html.dark input:-webkit-autofill,
+  html.dark input:-webkit-autofill:hover,
+  html.dark input:-webkit-autofill:focus,
+  html.dark textarea:-webkit-autofill,
+  html.dark textarea:-webkit-autofill:hover,
+  html.dark textarea:-webkit-autofill:focus,
+  html.dark select:-webkit-autofill {
+    -webkit-text-fill-color: #f1f5f9;
+    -webkit-box-shadow: 0 0 0 1000px #040d22 inset;
+    caret-color: #f1f5f9;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes profile-tab-enter-left {
+  from {
+    opacity: 0;
+    transform: translateX(-14px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes profile-tab-enter-right {
+  from {
+    opacity: 0;
+    transform: translateX(14px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+.animate-tab-from-left {
+  animation: profile-tab-enter-left 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-tab-from-right {
+  animation: profile-tab-enter-right 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes workspace-view-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes workspace-panel-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-view-enter {
+  animation: workspace-view-enter 220ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.animate-panel-enter {
+  animation: workspace-panel-enter 200ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+@keyframes classroom-card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes empty-badge-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.classroom-section-card {
+  animation: classroom-card-enter 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  transition: border-color 200ms ease, box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.classroom-section-card:hover {
+  box-shadow: 0 10px 26px -14px rgba(15, 23, 42, 0.14);
+}
+
+html.dark .classroom-section-card:hover {
+  box-shadow: 0 12px 28px -16px rgba(0, 0, 0, 0.45);
+}
+
+.classroom-stagger-1 {
+  animation-delay: 0ms;
+}
+.classroom-stagger-2 {
+  animation-delay: 35ms;
+}
+.classroom-stagger-3 {
+  animation-delay: 70ms;
+}
+.classroom-stagger-4 {
+  animation-delay: 105ms;
+}
+.classroom-stagger-5 {
+  animation-delay: 140ms;
+}
+.classroom-stagger-6 {
+  animation-delay: 175ms;
+}
+
+.classroom-empty-box {
+  transition:
+    border-color 220ms ease,
+    background-color 220ms ease,
+    box-shadow 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.classroom-empty-badge {
+  animation: empty-badge-enter 300ms cubic-bezier(0.16, 1, 0.3, 1) 60ms both;
+}
+
+@keyframes lobby-dialog-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes lobby-board-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.lobby-dialog-enter {
+  animation: lobby-dialog-enter 220ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.lobby-board-card {
+  animation: lobby-board-enter 280ms cubic-bezier(0.16, 1, 0.3, 1) 50ms backwards;
+  transition:
+    border-color 220ms ease,
+    box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lobby-board-card:hover {
+  box-shadow: 0 14px 32px -18px rgba(30, 64, 175, 0.22);
+}
+
+html.dark .lobby-board-card:hover {
+  box-shadow: 0 16px 34px -18px rgba(37, 99, 235, 0.28);
+}
+
+.lobby-board-sheen {
+  opacity: 0;
+  transform: translateX(-130%) skewX(-18deg);
+  transition:
+    transform 800ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 320ms ease;
+}
+
+.lobby-board-card:hover .lobby-board-sheen {
+  opacity: 0.75;
+  transform: translateX(260%) skewX(-18deg);
+}
+
+@keyframes exam-question-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.994);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes exam-question-spotlight {
+  0% {
+    transform: scale(1);
+  }
+  35% {
+    transform: scale(1.012);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes exam-answer-pop {
+  0% {
+    transform: scale(0.88);
+  }
+  55% {
+    transform: scale(1.07);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes exam-option-sheen {
+  0% {
+    opacity: 0.55;
+    transform: translateX(-120%) skewX(-16deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(240%) skewX(-16deg);
+  }
+}
+
+@keyframes exam-omr-char-pop {
+  0% {
+    opacity: 0.45;
+    transform: translateY(4px) scale(0.84);
+  }
+  65% {
+    opacity: 1;
+    transform: translateY(-1px) scale(1.06);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.exam-question-card {
+  animation: exam-question-enter 260ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  transition:
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.exam-question-card:hover {
+  box-shadow: 0 10px 24px -16px rgba(15, 23, 42, 0.16);
+}
+
+html.dark .exam-question-card:hover {
+  box-shadow: 0 12px 26px -16px rgba(0, 0, 0, 0.5);
+}
+
+.exam-question-spotlight {
+  animation: exam-question-spotlight 420ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.exam-option-btn {
+  transition:
+    transform 150ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 150ms ease,
+    background-color 150ms ease,
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 150ms ease;
+}
+
+.exam-option-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px -10px rgba(30, 64, 175, 0.28);
+}
+
+.exam-option-btn:active {
+  transform: scale(0.985);
+}
+
+.exam-option-sheen {
+  animation: exam-option-sheen 460ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.exam-answer-pop {
+  animation: exam-answer-pop 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.exam-tf-btn {
+  transition:
+    transform 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 150ms ease,
+    background-color 150ms ease,
+    color 150ms ease,
+    box-shadow 160ms ease;
+}
+
+.exam-tf-btn:hover {
+  transform: translateY(-1px);
+}
+
+.exam-tf-btn:active {
+  transform: scale(0.96);
+}
+
+.exam-stmt-row {
+  transition: background-color 180ms ease;
+}
+
+.exam-omr-char-pop {
+  animation: exam-omr-char-pop 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.exam-omr-nav-btn {
+  transition:
+    transform 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    box-shadow 160ms ease;
+}
+
+.exam-omr-nav-btn:hover {
+  transform: translateY(-1px);
+}
+
+.exam-omr-nav-btn:active {
+  transform: scale(0.95);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-view-enter,
+  .animate-panel-enter,
+  .animate-tab-from-left,
+  .animate-tab-from-right,
+  .classroom-section-card,
+  .classroom-empty-badge,
+  .lobby-dialog-enter,
+  .lobby-board-card,
+  .exam-question-card,
+  .exam-question-spotlight,
+  .exam-option-sheen,
+  .exam-answer-pop,
+  .exam-omr-char-pop {
+    animation: none !important;
+  }
+
+  .classroom-section-card,
+  .classroom-empty-box,
+  .lobby-board-card,
+  .lobby-board-sheen,
+  .exam-question-card,
+  .exam-option-btn,
+  .exam-tf-btn,
+  .exam-stmt-row,
+  .exam-omr-nav-btn {
+    transition: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]),
+  select,
+  textarea {
+    font-size: max(16px, 1rem);
+  }
+
+  .backdrop-blur-md,
+  .backdrop-blur-sm,
+  .backdrop-blur-xs {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+
+  .lobby-board-sheen,
+  .exam-option-sheen {
+    display: none !important;
+  }
+
+  .animate-view-enter,
+  .animate-panel-enter,
+  .classroom-section-card,
+  .lobby-board-card,
+  .exam-question-card {
+    animation-duration: 140ms !important;
+  }
+}
+
+.qb-scroll-area {
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+  overscroll-behavior: auto;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.55) transparent;
+}
+
+@media (min-width: 768px) {
+  .qb-scroll-area {
+    overscroll-behavior: contain;
+  }
+}
+
+.qb-scroll-area::-webkit-scrollbar {
+  width: 6px;
+}
+
+.qb-scroll-area::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.qb-scroll-area::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background-color: rgba(148, 163, 184, 0.55);
+}
+
+.qb-scroll-area::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(100, 116, 139, 0.75);
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  @page {
+    size: A4;
+    margin: 15mm 18mm;
+  }
+}
+
+.exam-no-select {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.exam-no-select input,
+.exam-no-select textarea {
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+}
+

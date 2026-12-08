@@ -1,0 +1,637 @@
+{
+  "initialized": true,
+  "version": 9,
+  "data": {
+    "questions": [],
+    "questionBankFiles": [],
+    "exams": [],
+    "submissions": [],
+    "privateClasses": [
+      {
+        "id": "pclass_seed_toan12",
+        "classCode": "12A1-TOAN",
+        "name": "Toán 12A1 — Ôn thi Tốt nghiệp THPT 2025",
+        "grade": 12,
+        "subject": "toan",
+        "description": "Lớp ôn luyện chuyên sâu cấu trúc 3 dạng thức Toán 12 (Hàm số, Nguyên hàm – Tích phân, Oxyz, Xác suất).",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-01T08:00:00.000Z"
+      },
+      {
+        "id": "pclass_seed_toan12_vdc",
+        "classCode": "12A1-HSG",
+        "name": "Toán 12 — Chuyên đề Vận dụng cao",
+        "grade": 12,
+        "subject": "toan",
+        "description": "Nhóm bồi dưỡng câu hỏi Phần II (Đúng/Sai) và Phần III (Trả lời ngắn) mục tiêu 9+.",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-02T08:00:00.000Z"
+      },
+      {
+        "id": "pclass_seed_vatli12",
+        "classCode": "12A1-VATLI",
+        "name": "Vật lí 12 — Nhiệt học & Khí lí tưởng",
+        "grade": 12,
+        "subject": "vat_li",
+        "description": "Lớp học và kiểm tra định kỳ môn Vật lí 12 theo chương trình GDPT 2018.",
+        "ownerTeacherId": "GV0003",
+        "ownerTeacherName": "Cô Lê Thu Hà",
+        "createdAt": "2025-05-02T09:00:00.000Z"
+      }
+    ],
+    "classJoinRequests": [
+      {
+        "id": "cjr_seed_student1_toan12",
+        "classId": "pclass_seed_toan12",
+        "classCode": "12A1-TOAN",
+        "studentUserId": "HV0001",
+        "studentName": "Nguyễn Minh Anh",
+        "studentSbd": "0102588",
+        "studentClass": "12A1",
+        "studentEmail": "hocsinh@kythi2025.edu.vn",
+        "status": "approved",
+        "requestedAt": "2025-05-01T08:15:00.000Z",
+        "reviewedAt": "2025-05-01T08:20:00.000Z",
+        "reviewedByTeacherName": "ThS. Trần Quốc Bảo"
+      },
+      {
+        "id": "cjr_seed_guest_toan12",
+        "classId": "pclass_seed_toan12",
+        "classCode": "12A1-TOAN",
+        "studentUserId": "guest_student",
+        "studentName": "Học sinh (Xem thử)",
+        "studentClass": "12A1",
+        "status": "approved",
+        "requestedAt": "2025-05-01T08:15:00.000Z",
+        "reviewedAt": "2025-05-01T08:20:00.000Z",
+        "reviewedByTeacherName": "ThS. Trần Quốc Bảo"
+      },
+      {
+        "id": "cjr_seed_pending_demo1",
+        "classId": "pclass_seed_toan12",
+        "classCode": "12A1-TOAN",
+        "studentUserId": "demo_student_pending_01",
+        "studentName": "Trần Gia Huy",
+        "studentSbd": "0102615",
+        "studentClass": "12A1",
+        "studentEmail": "giahuy.12a1@kythi2025.edu.vn",
+        "status": "pending",
+        "requestedAt": "2025-05-08T14:20:00.000Z"
+      }
+    ],
+    "classMaterials": [
+      {
+        "id": "cmat_toan_01",
+        "classId": "pclass_seed_toan12",
+        "title": "Đề cương công thức trọng tâm Toán 12 — Cấu trúc 3 Dạng thức 2025",
+        "subject": "toan",
+        "grade": 12,
+        "category": "Tài liệu ôn tập",
+        "summary": "Tổng hợp công thức Giải tích 12 (Đạo hàm, Nguyên hàm – Tích phân), Oxyz và Xác suất có điều kiện.",
+        "keyPoints": [
+          "Khảo sát sự biến thiên, tiệm cận và cực trị hàm bậc 3, phân thức.",
+          "Tích phân từng phần, diện tích hình phẳng và thể tích vật tròn xoay.",
+          "Phương trình mặt phẳng, đường thẳng, mặt cầu trong không gian Oxyz.",
+          "Công thức Bayes và xác suất toàn phần thường gặp ở Phần II & Phần III."
+        ],
+        "contentText": "ĐỀ CƯƠNG ÔN TẬP TOÁN HỌC 12 — LỚP 12A1-TOAN\nGiáo viên gửi: ThS. Trần Quốc Bảo\n------------------------------------------------------------------------\n1. ỨNG DỤNG ĐẠO HÀM KHẢO SÁT HÀM SỐ\n- Hàm bậc ba y = ax^3 + bx^2 + cx + d: có 2 cực trị khi b^2 - 3ac > 0.\n- Tiệm cận ngang của y = (ax+b)/(cx+d): y = a/c; tiệm cận đứng: x = -d/c.\n\n2. NGUYÊN HÀM & TÍCH PHÂN\n- S = ∫_a^b |f(x) - g(x)| dx.\n- V = π ∫_a^b [f(x)]^2 dx.\n\n3. HÌNH HỌC KHÔNG GIAN OXYZ\n- Mặt cầu tâm I(a;b;c) bán kính R: (x-a)^2 + (y-b)^2 + (z-c)^2 = R^2.",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-05T08:00:00.000Z"
+      },
+      {
+        "id": "cmat_toan_02",
+        "classId": "pclass_seed_toan12",
+        "title": "Phiếu hướng dẫn giải nhanh Phần III (Trả lời ngắn 4 ký tự)",
+        "subject": "toan",
+        "grade": 12,
+        "category": "Kỹ năng làm bài",
+        "summary": "Quy tắc làm tròn số, điền dấu trừ (-) và dấu phẩy thập phân chuẩn phiếu chấm OMR 2025.",
+        "keyPoints": [
+          "Chỉ điền tối đa 4 ký tự (bao gồm cả dấu trừ hoặc dấu phẩy/chấm thập phân).",
+          "Kiểm tra kỹ yêu cầu làm tròn đến hàng phần mười hay hàng phần trăm."
+        ],
+        "contentText": "HƯỚNG DẪN PHẦN III — TRẢ LỜI NGẮN TOÁN 12\nGiáo viên gửi: ThS. Trần Quốc Bảo\n------------------------------------------------------------------------\n- Mỗi câu đúng được 0,50 điểm.\n- Kết quả âm chiếm 1 ô cho dấu \"-\", còn lại tối đa 3 chữ số.\n- Nên kiểm tra lại điều kiện nghiệm trước khi điền kết quả cuối.",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-06T09:00:00.000Z"
+      },
+      {
+        "id": "cmat_toan_hsg_01",
+        "classId": "pclass_seed_toan12_vdc",
+        "title": "Chuyên đề Tích phân hàm ẩn & Bất đẳng thức hàm số",
+        "subject": "toan",
+        "grade": 12,
+        "category": "Chuyên đề nâng cao",
+        "summary": "Các dạng bài toán tích phân liên kết đạo hàm f(x) và f'(x) mức độ Vận dụng cao.",
+        "keyPoints": [
+          "Nhận diện biểu thức đạo hàm của tích u(x)·v(x) hoặc thương u(x)/v(x).",
+          "Khai thác tính chất hàm chẵn, hàm lẻ và đổi biến đối xứng."
+        ],
+        "contentText": "CHUYÊN ĐỀ TÍCH PHÂN HÀM ẨN\nGiáo viên: ThS. Trần Quốc Bảo\n- Sử dụng kỹ thuật nhân thêm nhân tử tích phân e^{g(x)}.",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-07T08:00:00.000Z"
+      },
+      {
+        "id": "cmat_vatli_01",
+        "classId": "pclass_seed_vatli12",
+        "title": "Tóm tắt Định luật I Nhiệt động lực học & Khí lí tưởng",
+        "subject": "vat_li",
+        "grade": 12,
+        "category": "Tài liệu chuyên đề",
+        "summary": "Quy ước dấu ΔU = Q + A, công thức nhiệt nóng chảy riêng và phương trình trạng thái Clapeyron.",
+        "keyPoints": [
+          "Q = m·c·ΔT, Q = λ·m, Q = L·m.",
+          "pV = nRT với R = 8,31 J/(mol·K) và T(K) = t(°C) + 273."
+        ],
+        "contentText": "TÓM TẮT VẬT LÍ NHIỆT 12\nGiáo viên: Cô Lê Thu Hà\n- Định luật I: ΔU = Q + A.\n- Khí lí tưởng: p1V1/T1 = p2V2/T2.",
+        "ownerTeacherId": "GV0003",
+        "ownerTeacherName": "Cô Lê Thu Hà",
+        "createdAt": "2025-05-04T10:00:00.000Z"
+      }
+    ],
+    "classAssignments": [
+      {
+        "id": "casg_toan_01",
+        "classId": "pclass_seed_toan12",
+        "title": "Bài tập Tuần 1: Khảo sát hàm số & Đường tiệm cận",
+        "subject": "toan",
+        "grade": 12,
+        "description": "Hoàn thành bộ câu hỏi trắc nghiệm nhận biết – thông hiểu về khoảng đồng biến và tiệm cận đồ thị.",
+        "dueDateLabel": "Thứ 6 · 21:00",
+        "estimatedMinutes": 20,
+        "relatedRoomCode": "TOAN2025",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-05T08:30:00.000Z"
+      },
+      {
+        "id": "casg_toan_02",
+        "classId": "pclass_seed_toan12",
+        "title": "Bài tập Tuần 2: Nguyên hàm – Tích phân & Hình học Oxyz",
+        "subject": "toan",
+        "grade": 12,
+        "description": "Luyện tập xác định vectơ pháp tuyến mặt phẳng, tâm – bán kính mặt cầu và tích phân cơ bản.",
+        "dueDateLabel": "Chủ nhật · 20:00",
+        "estimatedMinutes": 25,
+        "relatedRoomCode": "TOAN2025",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-06T08:30:00.000Z"
+      },
+      {
+        "id": "casg_toan_hsg_01",
+        "classId": "pclass_seed_toan12_vdc",
+        "title": "Phiếu luyện tập Vận dụng cao: Xác suất có điều kiện",
+        "subject": "toan",
+        "grade": 12,
+        "description": "Giải 5 bài toán xác suất thực tế chuẩn bị cho phần Trả lời ngắn.",
+        "dueDateLabel": "Thứ 7 · 21:00",
+        "estimatedMinutes": 30,
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-07T09:00:00.000Z"
+      },
+      {
+        "id": "casg_vatli_01",
+        "classId": "pclass_seed_vatli12",
+        "title": "Bài tập Nhiệt học: Phương trình trạng thái khí lí tưởng",
+        "subject": "vat_li",
+        "grade": 12,
+        "description": "Luyện tập tính áp suất, thể tích và nhiệt độ tuyệt đối trong các đẳng quá trình.",
+        "dueDateLabel": "Thứ 5 · 20:00",
+        "estimatedMinutes": 15,
+        "relatedRoomCode": "VATLI25",
+        "ownerTeacherId": "GV0003",
+        "ownerTeacherName": "Cô Lê Thu Hà",
+        "createdAt": "2025-05-05T10:00:00.000Z"
+      }
+    ],
+    "assignmentSubmissions": [],
+    "classSchedules": [
+      {
+        "id": "csch_mon_1",
+        "classId": "pclass_seed_toan12",
+        "dayKey": "mon",
+        "weekStart": "2026-11-30",
+        "timeSlot": "19:30 – 21:00",
+        "subject": "toan",
+        "topic": "Ứng dụng đạo hàm & Khảo sát hàm số",
+        "roomOrNote": "Trực tuyến · Lớp 12A1-TOAN",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-01T08:00:00.000Z"
+      },
+      {
+        "id": "csch_tue_1",
+        "classId": "pclass_seed_vatli12",
+        "dayKey": "tue",
+        "weekStart": "2026-11-30",
+        "timeSlot": "19:30 – 21:00",
+        "subject": "vat_li",
+        "topic": "Vật lí nhiệt & Định luật I Nhiệt động lực học",
+        "roomOrNote": "Trực tuyến · Lớp 12A1-VATLI",
+        "ownerTeacherId": "GV0003",
+        "ownerTeacherName": "Cô Lê Thu Hà",
+        "createdAt": "2025-05-01T08:00:00.000Z"
+      },
+      {
+        "id": "csch_wed_1",
+        "classId": "pclass_seed_toan12",
+        "dayKey": "wed",
+        "weekStart": "2026-11-30",
+        "timeSlot": "19:30 – 21:00",
+        "subject": "toan",
+        "topic": "Nguyên hàm – Tích phân & Hình học Oxyz",
+        "roomOrNote": "Chữa bài tập tuần · 12A1-TOAN",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-01T08:00:00.000Z"
+      },
+      {
+        "id": "csch_thu_1",
+        "classId": "pclass_seed_toan12_vdc",
+        "dayKey": "thu",
+        "weekStart": "2026-11-30",
+        "timeSlot": "19:30 – 21:00",
+        "subject": "toan",
+        "topic": "Chuyên đề Tích phân hàm ẩn & Oxyz nâng cao",
+        "roomOrNote": "Lớp 12A1-HSG",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-01T08:00:00.000Z"
+      },
+      {
+        "id": "csch_fri_1",
+        "classId": "pclass_seed_vatli12",
+        "dayKey": "fri",
+        "weekStart": "2026-11-30",
+        "timeSlot": "19:30 – 21:00",
+        "subject": "vat_li",
+        "topic": "Luyện đề Vật lí 3 phần chuẩn 2025",
+        "roomOrNote": "Phòng thi VATLI25",
+        "ownerTeacherId": "GV0003",
+        "ownerTeacherName": "Cô Lê Thu Hà",
+        "createdAt": "2025-05-01T08:00:00.000Z"
+      },
+      {
+        "id": "csch_sat_1",
+        "classId": "pclass_seed_toan12",
+        "dayKey": "sat",
+        "weekStart": "2026-11-30",
+        "timeSlot": "14:30 – 16:30",
+        "subject": "toan",
+        "topic": "Giải đáp thắc mắc & Luyện Đúng/Sai",
+        "roomOrNote": "Phụ đạo nhóm 12A1-TOAN",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-01T08:00:00.000Z"
+      },
+      {
+        "id": "csch_sun_1",
+        "classId": "pclass_seed_toan12",
+        "dayKey": "sun",
+        "weekStart": "2026-11-30",
+        "timeSlot": "08:30 – 10:30",
+        "subject": "toan",
+        "topic": "Thi thử định kỳ tuần (90 phút)",
+        "roomOrNote": "Bài thi TOAN2025",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-01T08:00:00.000Z"
+      },
+      {
+        "id": "csch_next_tue_1",
+        "classId": "pclass_seed_vatli12",
+        "dayKey": "tue",
+        "weekStart": "2026-12-07",
+        "timeSlot": "19:00 – 20:30",
+        "subject": "vat_li",
+        "topic": "Khí lí tưởng & Phương trình trạng thái Clapeyron",
+        "roomOrNote": "Trực tuyến · Lớp 12A1-VATLI",
+        "ownerTeacherId": "GV0003",
+        "ownerTeacherName": "Cô Lê Thu Hà",
+        "createdAt": "2025-05-01T08:00:00.000Z"
+      },
+      {
+        "id": "csch_next_thu_1",
+        "classId": "pclass_seed_toan12",
+        "dayKey": "thu",
+        "weekStart": "2026-12-07",
+        "timeSlot": "20:00 – 21:30",
+        "subject": "toan",
+        "topic": "Xác suất có điều kiện & Công thức Bayes",
+        "roomOrNote": "Trực tuyến · Lớp 12A1-TOAN",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-01T08:00:00.000Z"
+      },
+      {
+        "id": "csch_next_sat_1",
+        "classId": "pclass_seed_toan12_vdc",
+        "dayKey": "sat",
+        "weekStart": "2026-12-07",
+        "timeSlot": "15:00 – 17:00",
+        "subject": "toan",
+        "topic": "Tổng ôn bài toán thực tế & Trả lời ngắn",
+        "roomOrNote": "Lớp 12A1-HSG",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-01T08:00:00.000Z"
+      },
+      {
+        "id": "csch_prev_mon_1",
+        "classId": "pclass_seed_toan12",
+        "dayKey": "mon",
+        "weekStart": "2026-11-23",
+        "timeSlot": "19:30 – 21:00",
+        "subject": "toan",
+        "topic": "Tính đơn điệu & Cực trị của hàm số",
+        "roomOrNote": "Trực tuyến · Lớp 12A1-TOAN",
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-01T08:00:00.000Z"
+      },
+      {
+        "id": "csch_prev_fri_1",
+        "classId": "pclass_seed_vatli12",
+        "dayKey": "fri",
+        "weekStart": "2026-11-23",
+        "timeSlot": "19:30 – 21:00",
+        "subject": "vat_li",
+        "topic": "Chữa chuyên đề Nhiệt dung riêng & Nội năng",
+        "roomOrNote": "Trực tuyến · Lớp 12A1-VATLI",
+        "ownerTeacherId": "GV0003",
+        "ownerTeacherName": "Cô Lê Thu Hà",
+        "createdAt": "2025-05-01T08:00:00.000Z"
+      }
+    ],
+    "classFeedPosts": [
+      {
+        "id": "cfeed_toan_01",
+        "classId": "pclass_seed_toan12",
+        "title": "Lưu ý cấu trúc đề thi thử Toán 12 tuần này (3 dạng thức 2025)",
+        "content": "Các em ôn kỹ đề cương công thức trọng tâm và hoàn thành Bài tập Tuần 1 trước Thứ 6. Khi làm Phần III (Trả lời ngắn), chú ý quy tắc làm tròn và điền tối đa 4 ký tự theo chuẩn OMR.",
+        "pinned": true,
+        "ownerTeacherId": "GV0001",
+        "ownerTeacherName": "ThS. Trần Quốc Bảo",
+        "createdAt": "2025-05-08T08:00:00.000Z"
+      },
+      {
+        "id": "cfeed_vatli_01",
+        "classId": "pclass_seed_vatli12",
+        "title": "Nhắc lịch kiểm tra chuyên đề Nhiệt học & Khí lí tưởng",
+        "content": "Cô đã đăng tài liệu Tóm tắt Định luật I Nhiệt động lực học. Cả lớp đọc trước tài liệu và làm bài tập củng cố trước buổi học tuần tới.",
+        "pinned": true,
+        "ownerTeacherId": "GV0003",
+        "ownerTeacherName": "Cô Lê Thu Hà",
+        "createdAt": "2025-05-07T14:30:00.000Z"
+      }
+    ],
+    "systemConfig": {
+      "allowSelfRegistration": true,
+      "allowGuestPreview": true,
+      "announcementEnabled": false,
+      "announcementText": "Kỳ thi thử Tốt nghiệp THPT 2025 đang mở phòng thi trực tuyến. Thí sinh vui lòng kiểm tra SBD trước khi vào phòng."
+    },
+    "accounts": [
+      {
+        "id": "AD0001",
+        "email": "admin@kythi2025.edu.vn",
+        "fullName": "Quản trị viên Hệ thống",
+        "role": "admin",
+        "phone": "0901000001",
+        "schoolName": "Ban Quản trị NTPEXION",
+        "createdAt": "2025-05-01T08:00:00.000Z",
+        "salt": "kythi2025_seed_adm_01",
+        "passwordHash": "0237cd37f835777d381a70f5d6fc3c238d5003dc03d56d587000f32904dae58d"
+      },
+      {
+        "id": "HV0001",
+        "email": "hocsinh@kythi2025.edu.vn",
+        "fullName": "Nguyễn Minh Anh",
+        "role": "student",
+        "phone": "0912345678",
+        "studentSbd": "0102588",
+        "createdAt": "2025-05-01T08:00:00.000Z",
+        "salt": "kythi2025_seed_stu_01",
+        "passwordHash": "55b60f3ef345b48fc729db9d123bc795b49cb640e7e452e236b61b63ffeb9ab7"
+      },
+      {
+        "id": "HV0002",
+        "email": "hs.nam@kythi2025.edu.vn",
+        "fullName": "Lê Hoàng Nam",
+        "role": "student",
+        "phone": "0987654321",
+        "studentSbd": "0102601",
+        "createdAt": "2025-05-03T08:00:00.000Z",
+        "salt": "kythi2025_seed_stu_02",
+        "passwordHash": "cb19c124ea046d463cd4379f8a6337de53ebca8616867fca156db6bbca377b13"
+      },
+      {
+        "id": "HV0003",
+        "email": "hs.linh@kythi2025.edu.vn",
+        "fullName": "Phạm Thảo Linh",
+        "role": "student",
+        "phone": "0934567890",
+        "studentSbd": "0102602",
+        "createdAt": "2025-05-04T08:00:00.000Z",
+        "salt": "kythi2025_seed_stu_03",
+        "passwordHash": "ec3f9249937203f6fb51c4d345165862391d03d30db165b883b78c34dcba3082"
+      },
+      {
+        "id": "HV0004",
+        "email": "hs.khang@kythi2025.edu.vn",
+        "fullName": "Võ Minh Khang",
+        "role": "student",
+        "phone": "0978123456",
+        "studentSbd": "0102603",
+        "createdAt": "2025-05-05T08:00:00.000Z",
+        "salt": "kythi2025_seed_stu_04",
+        "passwordHash": "4d516def9b09c54a820d123c0ab4c209f3cc69a41bcdab23bf933074d9e2d885"
+      },
+      {
+        "id": "GV0001",
+        "email": "giaovien@kythi2025.edu.vn",
+        "fullName": "ThS. Trần Quốc Bảo",
+        "role": "teacher",
+        "phone": "0909112233",
+        "schoolName": "THPT Chuyên Chu Văn An",
+        "subject": "toan",
+        "createdAt": "2025-05-01T08:00:00.000Z",
+        "salt": "kythi2025_seed_tch_01",
+        "passwordHash": "d45dc5c65e9efe6556a8018521d774e6e1adc8bfd981d16388494481c41256e3"
+      },
+      {
+        "id": "GV0002",
+        "email": "gv.hai@kythi2025.edu.vn",
+        "fullName": "Cô Nguyễn Thị Hải (gv.hai)",
+        "role": "teacher",
+        "phone": "0918223344",
+        "schoolName": "THPT Nguyễn Huệ",
+        "subject": "ngu_van",
+        "createdAt": "2025-05-02T08:00:00.000Z",
+        "salt": "kythi2025_seed_tch_02",
+        "passwordHash": "7349e484de34dab43d20c1dd8892233869de019a7c13646c3e12f1a6d05b09b5"
+      }
+    ],
+    "customSubjects": [],
+    "teacherAlerts": [
+      {
+        "id": "seed_alert_1",
+        "timestamp": "2025-02-20T08:42:11Z",
+        "studentName": "Lê Hoàng Nam",
+        "studentSbd": "0102483",
+        "studentClass": "12A2",
+        "examId": "exam_toan_tn2025",
+        "examTitle": "Đề tham khảo Tốt nghiệp THPT 2025 — Môn Toán",
+        "roomCode": "TOAN2025",
+        "variantCode": "0103",
+        "actionType": "violation",
+        "title": "Chuyển tab trình duyệt",
+        "detail": "Chuyển sang cửa sổ khác trong 4 giây khi đang làm bài thi",
+        "severity": "critical",
+        "read": false
+      },
+      {
+        "id": "seed_alert_2",
+        "timestamp": "2025-02-21T14:18:05Z",
+        "studentName": "Đỗ Đức Anh",
+        "studentSbd": "0102519",
+        "studentClass": "12A4",
+        "examId": "exam_hoahoc_gk2",
+        "examTitle": "Kiểm tra Giữa kỳ II — Hóa học 12",
+        "roomCode": "HOAHOC25",
+        "variantCode": "0301",
+        "actionType": "paused_exam",
+        "title": "Rời tiêu điểm & tạm dừng phòng thi",
+        "detail": "Cửa sổ phòng thi mất tiêu điểm thao tác và tạm dừng làm bài",
+        "severity": "warning",
+        "read": true
+      }
+    ],
+    "systemLogs": [
+      {
+        "id": "syslog_1796190491060_ng5f5",
+        "timestamp": "2026-12-02T05:48:11.060Z",
+        "category": "exam",
+        "level": "info",
+        "action": "Cập nhật đề thi / trạng thái phòng thi",
+        "detail": "Cập nhật đề \"Kiểm tra Thường xuyên 15 phút — Tin học 12 (3 Dạng thức)\" (Mã phòng TINHOC15 · Trạng thái: active).",
+        "actorName": "Quản trị viên Hệ thống",
+        "actorRole": "admin",
+        "actorId": "AD0001",
+        "targetLabel": "TINHOC15"
+      },
+      {
+        "id": "syslog_1796190490540_jjm3v",
+        "timestamp": "2026-12-02T05:48:10.540Z",
+        "category": "exam",
+        "level": "info",
+        "action": "Cập nhật đề thi / trạng thái phòng thi",
+        "detail": "Cập nhật đề \"Kiểm tra Thường xuyên 15 phút — Tin học 12 (3 Dạng thức)\" (Mã phòng TINHOC15 · Trạng thái: active).",
+        "actorName": "Quản trị viên Hệ thống",
+        "actorRole": "admin",
+        "actorId": "AD0001",
+        "targetLabel": "TINHOC15"
+      },
+      {
+        "id": "syslog_1796190488260_9k2f0",
+        "timestamp": "2026-12-02T05:48:08.260Z",
+        "category": "exam",
+        "level": "info",
+        "action": "Cập nhật đề thi / trạng thái phòng thi",
+        "detail": "Cập nhật đề \"Kiểm tra Thường xuyên 15 phút — Tin học 12 (3 Dạng thức)\" (Mã phòng TINHOC15 · Trạng thái: active).",
+        "actorName": "Quản trị viên Hệ thống",
+        "actorRole": "admin",
+        "actorId": "AD0001",
+        "targetLabel": "TINHOC15"
+      },
+      {
+        "id": "syslog_1796190252942_4lxta",
+        "timestamp": "2026-12-02T05:44:12.942Z",
+        "category": "auth",
+        "level": "info",
+        "action": "Đăng nhập nhanh tài khoản mẫu",
+        "detail": "Đăng nhập nhanh vai trò admin: Quản trị viên Hệ thống (admin@kythi2025.edu.vn).",
+        "actorName": "Quản trị viên Hệ thống",
+        "actorRole": "admin",
+        "actorId": "AD0001",
+        "targetLabel": "admin@kythi2025.edu.vn"
+      },
+      {
+        "id": "syslog_seed_6",
+        "timestamp": "2025-05-12T08:15:00.000Z",
+        "category": "security",
+        "level": "error",
+        "action": "Phát hiện chuyển tab phòng thi",
+        "detail": "Thí sinh Lê Hoàng Nam (0102483) rời thẻ trình duyệt 4 giây khi làm đề TOAN2025.",
+        "actorName": "Lê Hoàng Nam",
+        "actorRole": "student",
+        "targetLabel": "Phòng TOAN2025 · Mã đề 0103"
+      },
+      {
+        "id": "syslog_seed_5",
+        "timestamp": "2025-05-11T14:20:00.000Z",
+        "category": "exam",
+        "level": "info",
+        "action": "Nộp bài thi trực tuyến",
+        "detail": "Thí sinh Nguyễn Minh Anh (0102588) hoàn thành đề Toán 2025 và lưu phiếu điểm.",
+        "actorName": "Nguyễn Minh Anh",
+        "actorRole": "student",
+        "actorId": "HV0001",
+        "targetLabel": "TOAN2025"
+      },
+      {
+        "id": "syslog_seed_4",
+        "timestamp": "2025-05-10T09:30:00.000Z",
+        "category": "class",
+        "level": "info",
+        "action": "Khởi tạo lớp học & lịch học tuần",
+        "detail": "Khởi tạo các lớp học mẫu (12A1-TOAN, 12A1-HSG, 12A1-VATLI) cùng tài liệu và bài tập.",
+        "actorName": "ThS. Trần Quốc Bảo",
+        "actorRole": "teacher",
+        "actorId": "GV0001",
+        "targetLabel": "12A1-TOAN"
+      },
+      {
+        "id": "syslog_seed_3",
+        "timestamp": "2025-05-05T08:10:00.000Z",
+        "category": "question",
+        "level": "info",
+        "action": "Nạp ngân hàng câu hỏi chuẩn 2025",
+        "detail": "Đồng bộ bộ câu hỏi 3 dạng thức (Trắc nghiệm, Đúng/Sai, Trả lời ngắn) cho 5 môn thi.",
+        "actorName": "Quản trị viên Hệ thống",
+        "actorRole": "admin",
+        "actorId": "AD0001",
+        "targetLabel": "Ngân hàng câu hỏi"
+      },
+      {
+        "id": "syslog_seed_2",
+        "timestamp": "2025-05-01T08:05:00.000Z",
+        "category": "auth",
+        "level": "info",
+        "action": "Khởi tạo danh sách tài khoản gốc",
+        "detail": "Khởi tạo tài khoản Quản trị viên, Giáo viên và Học sinh mẫu trong kho cục bộ.",
+        "actorName": "Hệ thống NTPEXION",
+        "actorRole": "system",
+        "targetLabel": "authStore"
+      },
+      {
+        "id": "syslog_seed_1",
+        "timestamp": "2025-05-01T08:00:00.000Z",
+        "category": "system",
+        "level": "info",
+        "action": "Khởi chạy hệ thống NTPEXION",
+        "detail": "Cổng thi trực tuyến theo Thông tư 2025 sẵn sàng hoạt động.",
+        "actorName": "Hệ thống NTPEXION",
+        "actorRole": "system",
+        "targetLabel": "System Core"
+      }
+    ],
+    "supportChats": []
+  }
+}
